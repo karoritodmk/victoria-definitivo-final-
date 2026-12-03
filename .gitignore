@@ -1,0 +1,4 @@
+﻿node_modules/
+appm/node_modules/
+appm/.expo/
+backend/venv/
